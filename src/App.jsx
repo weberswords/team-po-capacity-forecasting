@@ -767,7 +767,7 @@ const CapacityForecastTool = () => {
                         <th className="px-2 py-2 text-left font-semibold">Age</th>
                         <th className="px-2 py-2 text-left font-semibold">Users</th>
                         <th className="px-2 py-2 text-left font-semibold">Integrations</th>
-                        <th className="px-2 py-2 text-left font-semibold">Inc/Mo</th>
+                        <th className="px-2 py-2 text-left font-semibold">Incidents/Month</th>
                         <th className="px-2 py-2 text-left font-semibold">Deploy</th>
                         <th className="px-2 py-2 text-left font-semibold">Team Units</th>
                         <th className="px-2 py-2 text-left font-semibold">Actions</th>
